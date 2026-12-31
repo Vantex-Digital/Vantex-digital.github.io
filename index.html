@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Home — Vantex Digital</title>
+  <meta name="description" content="Stop losing clients to competitors who simply look more official online. Custom mobile-first websites engineered for instant trust." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home" class="min-h-screen flex flex-col">
+  <div id="scrollProgress"></div>
+  <header id="siteHeader" class="sticky top-0 z-40 backdrop-blur-md border-b border-lux" style="background: rgba(5, 7, 11, 0.90);"></header>
+
+  <main class="flex-1">
+    
+  <!-- 1. OPENING SCREEN FOMO HOOK (Android + PC Above-The-Fold Split with Realistic Motion) -->
+  <section class="cinema-stage min-h-[88vh] flex items-center border-b border-lux">
+    <div class="cinema-slide cinema-walk"></div>
+    <div class="cinema-slide cinema-handshake"></div>
+    <div class="cinema-sheen"></div>
+    <div class="cinema-overlay"></div>
+    <div class="cinema-vignette"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-9 sm:py-16 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+        <!-- Left: Dynamic Psychological FOMO Hook -->
+        <div class="lg:col-span-6 reveal in-view">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-gold-soft border border-[#d6a94f]/40 text-[11px] font-bold uppercase tracking-[0.14em] mb-4">
+            <span class="pulse-gold"></span>
+            <span id="heroSlotText">Only 3 Custom Build Slots Left This Month</span>
+          </div>
+
+          <h1 id="heroHeadline" class="font-serif-lux text-[36px] sm:text-5xl lg:text-[58px] font-bold leading-[1.03] tracking-tight text-white mb-4">
+            Right now, someone is choosing your competitor — only because they looked <span class="text-gold">official</span> online.
+          </h1>
+
+          <p id="heroSubcopy" class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl mb-6">
+            Nobody calls to tell you why they skipped you. They search your name on their phone, see nothing convincing, and quietly give their money to the next name that owns a proper website.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#builder" class="px-6 sm:px-7 py-3.5 rounded-full btn-gold font-bold text-xs sm:text-sm inline-flex items-center gap-2">
+              Claim Your Space Before It's Taken <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="work.html" data-spa="work" class="px-5 sm:px-6 py-3.5 rounded-full btn-ghost font-semibold text-xs sm:text-sm inline-flex items-center gap-2">
+              <i data-lucide="external-link" class="w-4 h-4 text-gold"></i> Inspect Live Proof
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px] sm:text-xs text-slate-400 mt-5">
+            <span class="inline-flex items-center gap-1.5"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-gold"></i> Free concept preview before you pay a rupee</span>
+            <span class="inline-flex items-center gap-1.5"><i data-lucide="smartphone" class="w-3.5 h-3.5 text-gold"></i> Built for instant Android &amp; PC trust</span>
+          </div>
+        </div>
+
+        <!-- Right: OPENING SCREEN "SILENT LOSS DETECTOR" (Android + PC Hook!) -->
+        <div class="lg:col-span-6 reveal in-view">
+          <div class="glass-hook rounded-3xl p-5 sm:p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <div class="text-[10px] font-bold uppercase tracking-[0.18em] text-rose-300">Silent Loss Check</div>
+                <div class="text-sm sm:text-base font-bold text-white mt-0.5">Tap your field — see what you lose every day without a site</div>
+              </div>
+              <span id="activeRoleBadge" class="text-[10px] px-2.5 py-1 rounded-full bg-gold-soft font-bold whitespace-nowrap">Business</span>
+            </div>
+
+            <!-- 8 High-Impact Field Pills -->
+            <div id="heroCategoryGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4"></div>
+
+            <!-- 1-Line Name Input -->
+            <div class="relative mb-3.5">
+              <i data-lucide="search" class="w-4 h-4 text-gold absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input id="heroBrandInput" type="text" placeholder="Type your name or brand to see your Google reality..."
+                class="w-full pl-10 pr-3 py-2.5 rounded-xl bg-black/60 border border-white/15 text-xs sm:text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#d6a94f]" />
+            </div>
+
+            <!-- Live Side-by-Side Psychological Contrast -->
+            <div id="heroContrastBox" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+
+            <div class="mt-3.5 flex items-center justify-between gap-2 text-[11px] pt-3 border-t border-white/10">
+              <span id="heroFomoLine" class="text-rose-300 font-semibold">Every delayed week hands warm referrals to competitors.</span>
+              <a href="contact.html" data-spa="contact" class="text-gold font-bold whitespace-nowrap hover:underline inline-flex items-center gap-1">Stop Losing <i data-lucide="arrow-right" class="w-3 h-3"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. THE INVISIBLE TAX: 3 MOMENTS COSTING YOU RIGHT NOW -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-22">
+    <div class="max-w-2xl mb-10 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-rose-300 mb-2">The Invisible Tax</p>
+      <h2 class="font-serif-lux text-3xl sm:text-5xl font-bold leading-tight mb-3">Being good at your work isn't enough if you look invisible online.</h2>
+      <p class="text-sm sm:text-base text-muted">Right now, people with half your skill are winning your clients simply because they have a clean link to share.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+      <div class="surface card-lift rounded-3xl p-6 sm:p-7">
+        <div class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-300 flex items-center justify-center mb-4"><i data-lucide="user-x" class="w-5 h-5"></i></div>
+        <h3 class="font-bold text-lg text-white mb-2">The Silent Walk-Away</h3>
+        <p class="text-sm text-muted leading-relaxed">When a referral searches your name and finds nothing official, they don't ask questions — they quietly close the tab and message your competitor.</p>
+      </div>
+      <div class="surface card-lift rounded-3xl p-6 sm:p-7">
+        <div class="w-10 h-10 rounded-xl bg-gold-soft flex items-center justify-center mb-4"><i data-lucide="trending-down" class="w-5 h-5"></i></div>
+        <h3 class="font-bold text-lg text-white mb-2">The Bargaining Trap</h3>
+        <p class="text-sm text-muted leading-relaxed">Without your own website, people treat you like a casual option and haggle over price. Own your domain and they respect your authority before calling.</p>
+      </div>
+      <div class="surface card-lift rounded-3xl p-6 sm:p-7">
+        <div class="w-10 h-10 rounded-xl bg-gold-soft flex items-center justify-center mb-4"><i data-lucide="clock" class="w-5 h-5"></i></div>
+        <h3 class="font-bold text-lg text-white mb-2">Lost While You Sleep</h3>
+        <p class="text-sm text-muted leading-relaxed">Clients, parents, and buyers research at 11 PM. Without a 24/7 website capturing their inquiry, every night sends warm leads straight to whoever is online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FIELD-SPECIFIC FOMO BREAKDOWN (All 8 Fields, Auto-Synced) -->
+  <section class="border-y border-lux bg-[#080c12] py-16 sm:py-22">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-8 reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold mb-2">What Waiting Costs Your Field</p>
+        <h2 class="font-serif-lux text-3xl sm:text-5xl font-bold mb-3">Your competitors are already claiming this advantage.</h2>
+        <p class="text-sm sm:text-base text-muted">See the exact gap between staying invisible and owning an unmistakable website in your industry.</p>
+      </div>
+
+      <div id="roleTabsBar" class="flex gap-2 overflow-x-auto hide-scroll justify-start lg:justify-center pb-3 mb-7 reveal"></div>
+      <div id="rolePanel" class="surface rounded-3xl p-6 sm:p-9 max-w-4xl mx-auto reveal"></div>
+    </div>
+  </section>
+
+  <!-- 4. INTERACTIVE BLUEPRINT BUILDER (Shopping-Mall Feature Merchandising) -->
+  <section id="builder" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-22">
+    <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold mb-2">Lock Your Advantage</p>
+      <h2 class="font-serif-lux text-3xl sm:text-5xl font-bold mb-3">Claim everything you need to outclass competitors.</h2>
+      <p class="text-sm sm:text-base text-muted">Start with the foundation built for your field, then add the high-trust upgrades serious brands refuse to launch without.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start reveal">
+      <div class="lg:col-span-8 space-y-6">
+        <div class="surface rounded-3xl p-5 sm:p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-gold mb-3">Step 1 — Secure Your Core Foundation</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <button type="button" data-base="Personal Identity Site" data-days="3–4 Days" class="base-opt text-left p-4 rounded-2xl surface-2 hover:border-[#d6a94f]/50 transition">
+              <div class="font-bold text-sm text-white">Personal Identity</div>
+              <div class="text-[11px] text-muted mt-1">Own your name before someone else does</div>
+            </button>
+            <button type="button" data-base="Authority Business Site (5-Page)" data-days="5–7 Days" class="base-opt addon-active text-left p-4 rounded-2xl surface-2 hover:border-[#d6a94f]/50 transition relative">
+              <span class="absolute top-2.5 right-2.5 text-[9px] px-2 py-0.5 rounded-full bg-gold-soft font-bold uppercase">Most Chosen</span>
+              <div class="font-bold text-sm text-gold">Authority Business</div>
+              <div class="text-[11px] text-slate-300 mt-1">5 high-trust pages built to dominate locally</div>
+            </button>
+            <button type="button" data-base="Complete Institute / Custom Portal" data-days="7–10 Days" class="base-opt text-left p-4 rounded-2xl surface-2 hover:border-[#d6a94f]/50 transition">
+              <div class="font-bold text-sm text-white">Complete Portal</div>
+              <div class="text-[11px] text-muted mt-1">Programs, calculators, notices &amp; capture</div>
+            </button>
+          </div>
+        </div>
+
+        <div class="surface rounded-3xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-gold">Step 2 — Don't Launch Without These (Most Clients Add 2–3)</span>
+            <span class="text-[11px] text-muted">Tap to bundle</span>
+          </div>
+          <div id="addonsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 surface rounded-3xl p-6 border border-[#d6a94f]/45 lg:sticky lg:top-24">
+        <div class="flex items-center justify-between mb-4 pb-3 border-b border-lux">
+          <span class="text-xs font-bold uppercase tracking-wider text-gold">Your Reserved Blueprint</span>
+          <span id="bundleDays" class="text-[11px] px-2.5 py-0.5 rounded-full bg-gold-soft font-bold">5–7 Days</span>
+        </div>
+        <div class="mb-4">
+          <div class="text-[11px] text-muted uppercase tracking-wider">Selected Build</div>
+          <div id="bundleBase" class="font-bold text-base text-white mt-0.5">Authority Business Site (5-Page)</div>
+        </div>
+        <div class="mb-5">
+          <div class="text-[11px] text-muted uppercase tracking-wider mb-2">Locked-In Upgrades (<span id="bundleCount">2</span>)</div>
+          <ul id="bundleList" class="space-y-2 text-xs text-slate-200"></ul>
+        </div>
+        <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-[11px] text-emerald-200 mb-5 flex gap-2">
+          <i data-lucide="gift" class="w-4 h-4 text-emerald-300 shrink-0 mt-0.5"></i>
+          <span>Zero risk: we build a <strong>Free Homepage Concept</strong> for your phone first. Don't wait until this month's slots close.</span>
+        </div>
+        <button id="lockBlueprintBtn" type="button" class="w-full py-3.5 rounded-full btn-gold font-bold text-sm flex items-center justify-center gap-2">
+          Lock Slot &amp; Claim Free Preview <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 90-DAY COST OF WAITING CALCULATOR (Daily 2-100 + 5/15/30/50 Presets!) -->
+  <section id="audit" class="border-y border-lux bg-[#080c12] py-16 sm:py-22">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+      <div class="lg:col-span-5">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-rose-300 mb-2">The Real Cost of "Maybe Later"</p>
+        <h2 class="font-serif-lux text-3xl sm:text-4xl font-bold leading-tight mb-4">Delaying 90 days quietly costs far more than building once.</h2>
+        <p class="text-sm text-muted leading-relaxed">Pick how many people check or hear about you in a normal day — even losing just 1 client out of every 50 lookups compounds fast.</p>
+      </div>
+      <div class="lg:col-span-7 surface rounded-3xl p-5 sm:p-8 space-y-5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-[11px] text-muted mr-1">Daily lookups:</span>
+          <button type="button" data-daily="5" class="daily-preset px-3 py-1 rounded-full surface-2 text-[11px] font-bold text-muted hover:text-white transition">5 / day</button>
+          <button type="button" data-daily="15" class="daily-preset px-3 py-1 rounded-full surface-2 text-[11px] font-bold text-muted hover:text-white transition">15 / day</button>
+          <button type="button" data-daily="30" class="daily-preset px-3 py-1 rounded-full surface-2 text-[11px] font-bold text-muted hover:text-white transition">30 / day</button>
+          <button type="button" data-daily="50" class="daily-preset px-3 py-1 rounded-full surface-2 text-[11px] font-bold text-muted hover:text-white transition">50 / day</button>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs sm:text-sm font-semibold mb-2">
+            <span class="text-muted">People searching or hearing your name per day</span>
+            <span id="calcDailyVal" class="text-gold font-bold">20 / day (600/mo)</span>
+          </div>
+          <input id="calcDaily" type="range" min="2" max="100" step="1" value="20" class="w-full" />
+        </div>
+        <div>
+          <div class="flex justify-between text-xs sm:text-sm font-semibold mb-2">
+            <span class="text-muted">Average value of 1 missed client / admission / order</span>
+            <span id="calcValueVal" class="text-gold font-bold">₹4,000</span>
+          </div>
+          <input id="calcValue" type="range" min="500" max="25000" step="500" value="4000" class="w-full" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-lux">
+          <div class="surface-2 rounded-2xl p-4">
+            <div class="text-[10px] uppercase tracking-wider text-muted">Missed at Just 1 in 50</div>
+            <div id="calcLeads" class="text-xl font-extrabold text-white mt-1">12 clients / mo</div>
+          </div>
+          <div class="surface-2 rounded-2xl p-4">
+            <div class="text-[10px] uppercase tracking-wider text-muted">Lost Every Month</div>
+            <div id="calcUpside" class="text-xl font-extrabold text-gold mt-1">₹48,000</div>
+          </div>
+          <div class="surface-2 rounded-2xl p-4 border border-rose-500/40 bg-rose-500/10">
+            <div class="text-[10px] uppercase tracking-wider text-rose-300">90-Day Loss of Waiting</div>
+            <div id="calc90" class="text-xl font-extrabold text-rose-300 mt-1">₹1,44,000</div>
+          </div>
+        </div>
+        <p class="text-[11px] text-muted">Conservative estimate assuming just 2% (1 in 50) of people looking you up choose someone else who looks more official online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PARTNERSHIP HANDSHAKE & FINAL SCARCITY CTA -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-22">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+      <div class="lg:col-span-6">
+        <div class="rounded-3xl overflow-hidden border border-lux relative shadow-2xl">
+          <img src="scene-handshake.jpg" alt="Executive partnership handshake" class="w-full aspect-[16/10] object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#05070b]/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-slate-200">
+            <span class="px-3 py-1 rounded-full bg-black/65 backdrop-blur-sm border border-white/15 font-semibold">Direct 1-on-1 Build</span>
+            <span class="text-gold font-bold">Strictly Limited Intake</span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-6 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft text-[10px] font-bold uppercase tracking-[0.16em]">
+          <span class="pulse-gold"></span> Don't Fall Behind This Month
+        </div>
+        <h2 class="font-serif-lux text-3xl sm:text-5xl font-bold leading-tight">Claim your spot before this month's queue closes.</h2>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">
+          We only take 3 custom builds at a time so every website gets obsessive Android &amp; PC polish. Once this month's spots fill, new requests move to next month — while your competitors keep taking the leads.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="contact.html" data-spa="contact" class="px-7 py-3.5 rounded-full btn-gold font-bold text-sm inline-flex items-center gap-2">
+            Reserve Free Concept Preview <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="mailto:kl733993@gmail.com" class="px-5 py-3.5 rounded-full btn-ghost text-sm font-semibold inline-flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-gold"></i> kl733993@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer id="siteFooter" class="border-t border-lux bg-[#030508] py-10"></footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

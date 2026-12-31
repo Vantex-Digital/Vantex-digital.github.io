@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Claim Slot — Vantex Digital</title>
+  <meta name="description" content="Stop losing clients to competitors who simply look more official online. Custom mobile-first websites engineered for instant trust." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact" class="min-h-screen flex flex-col">
+  <div id="scrollProgress"></div>
+  <header id="siteHeader" class="sticky top-0 z-40 backdrop-blur-md border-b border-lux" style="background: rgba(5, 7, 11, 0.90);"></header>
+
+  <main class="flex-1">
+    
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-22">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start reveal in-view">
+      <div class="lg:col-span-5 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft border border-[#d6a94f]/35 text-[10px] font-bold uppercase tracking-[0.16em]">
+          <span class="pulse-gold"></span> <span id="contactSlotText">Only 3 Custom Build Slots Left This Month</span>
+        </div>
+        <h1 class="font-serif-lux text-4xl sm:text-5xl font-bold leading-tight">Stop letting competitors take the first impression.</h1>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">
+          Reserve your free homepage concept now. Every brief is answered personally within 24 hours — once this month's 3 slots fill, new builds wait until next month.
+        </p>
+
+        <div class="surface rounded-2xl p-5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="w-11 h-11 rounded-xl bg-gold-soft flex items-center justify-center shrink-0"><i data-lucide="mail" class="w-5 h-5"></i></span>
+            <div class="min-w-0">
+              <div class="text-[11px] uppercase tracking-wider text-muted">Direct Email</div>
+              <a href="mailto:kl733993@gmail.com" class="font-bold text-sm sm:text-base text-white hover:text-gold transition break-all">kl733993@gmail.com</a>
+            </div>
+          </div>
+          <button id="copyEmailBtn" type="button" class="shrink-0 px-3 py-1.5 rounded-lg surface-2 text-[11px] font-bold text-gold hover:border-[#d6a94f]/50 transition">Copy</button>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-lux relative">
+          <img src="scene-handshake.jpg" alt="Partnership handshake" class="w-full aspect-[16/9] object-cover opacity-85" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#05070b]/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3.5 left-4 text-xs text-slate-200 font-semibold">Direct 1-on-1 execution &bull; Free concept first</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 surface rounded-3xl p-6 sm:p-9 border border-[#d6a94f]/35">
+        <h2 class="font-bold text-xl mb-1">60-Second Slot Reservation</h2>
+        <p class="text-xs text-muted mb-6">Your chosen field, brand name, and blueprint upgrades are pre-filled automatically below.</p>
+        <form id="leadForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block text-xs font-semibold text-muted">Your Name *
+              <input id="lfName" type="text" required placeholder="Full name"
+                class="mt-1.5 w-full px-4 py-3 rounded-xl surface-2 text-sm text-white outline-none focus:border-[#d6a94f]" />
+            </label>
+            <label class="block text-xs font-semibold text-muted">Your Email *
+              <input id="lfEmail" type="email" required placeholder="you@example.com"
+                class="mt-1.5 w-full px-4 py-3 rounded-xl surface-2 text-sm text-white outline-none focus:border-[#d6a94f]" />
+            </label>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block text-xs font-semibold text-muted">Business / Brand / School Name
+              <input id="lfBrand" type="text" placeholder="e.g. Horizon Academy"
+                class="mt-1.5 w-full px-4 py-3 rounded-xl surface-2 text-sm text-white outline-none focus:border-[#d6a94f]" />
+            </label>
+            <label class="block text-xs font-semibold text-muted">Website Build Level
+              <select id="lfGoal" class="mt-1.5 w-full px-4 py-3 rounded-xl surface-2 text-sm text-white outline-none focus:border-[#d6a94f]">
+                <option value="Personal Identity Site">Personal Identity Site</option>
+                <option value="Authority Business Site (5-Page)" selected>Authority Business Site (5-Page)</option>
+                <option value="Complete Institute / Custom Portal">Complete Institute / Custom Portal</option>
+                <option value="Website Redesign">Upgrade Existing Website</option>
+              </select>
+            </label>
+          </div>
+          <label class="block text-xs font-semibold text-muted">Project Details &amp; Selected Upgrades *
+            <textarea id="lfMsg" rows="4" required placeholder="Tell us what you do so we can craft your free homepage concept..."
+              class="mt-1.5 w-full px-4 py-3 rounded-xl surface-2 text-sm text-white outline-none focus:border-[#d6a94f] resize-none"></textarea>
+          </label>
+          <button id="lfSubmit" type="submit" class="w-full py-3.5 rounded-full btn-gold font-bold text-sm flex items-center justify-center gap-2">
+            <i data-lucide="send" class="w-4 h-4"></i> Lock My Slot &amp; Get Free Preview
+          </button>
+          <div id="lfFeedback" class="hidden rounded-xl p-4 text-xs font-semibold text-center space-y-2"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer id="siteFooter" class="border-t border-lux bg-[#030508] py-10"></footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
